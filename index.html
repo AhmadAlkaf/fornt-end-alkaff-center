@@ -1,0 +1,436 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title data-i18n="siteTitle">مركز الحسن بن عبدالله الكاف للثقافة والتنمية</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <!-- Header / Navigation -->
+    <header>
+        <div class="nav-container">
+            <a href="#home" class="logo-link">
+                <!-- Cultural Logo Design Matching Provided Image -->
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 120" id="site-logo">
+                    <!-- Left arch element (cut off edge like image) -->
+                    <path d="M 0 40 C 0 10, 40 10, 40 40 L 40 120" fill="none" stroke="#a68157" stroke-width="5" />
+                    <path d="M 10 50 C 10 25, 30 25, 30 50 L 30 120" fill="none" stroke="#a68157" stroke-width="3" />
+                    
+                    <!-- Center Logo Arch & Palm Leaf -->
+                    <g transform="translate(410, 10)">
+                        <!-- Outer Border Frame -->
+                        <rect x="0" y="0" width="100" height="100" rx="6" fill="none" stroke="#a68157" stroke-width="3" />
+                        <!-- Archway outline -->
+                        <path d="M 15 90 L 15 50 C 15 22, 85 22, 85 50 L 85 90 Z" fill="none" stroke="#a68157" stroke-width="3" />
+                        <!-- Islamic Geometry Details in top corner -->
+                        <rect x="75" y="10" width="8" height="8" fill="none" stroke="#a68157" stroke-width="1.5" transform="rotate(45 79 14)"/>
+                        <circle cx="85" cy="22" r="2" fill="#a68157"/>
+                        <!-- Palm Leaf stem -->
+                        <path d="M 22 80 Q 42 42 75 18" fill="none" stroke="#1d6239" stroke-width="3.5" stroke-linecap="round"/>
+                        <!-- Palm Fronds (leaves extending) -->
+                        <path d="M 33 67 C 24 58, 20 60, 15 63" fill="none" stroke="#1d6239" stroke-width="2.5" stroke-linecap="round"/>
+                        <path d="M 40 55 C 30 46, 26 48, 20 52" fill="none" stroke="#1d6239" stroke-width="2.5" stroke-linecap="round"/>
+                        <path d="M 48 45 C 38 36, 33 38, 27 42" fill="none" stroke="#1d6239" stroke-width="2.5" stroke-linecap="round"/>
+                        <path d="M 57 34 C 47 25, 42 27, 36 31" fill="none" stroke="#1d6239" stroke-width="2.5" stroke-linecap="round"/>
+                        <path d="M 68 24 C 58 15, 53 17, 47 21" fill="none" stroke="#1d6239" stroke-width="2.5" stroke-linecap="round"/>
+                        <!-- Arch Base Grid Ornament -->
+                        <line x1="15" y1="78" x2="85" y2="78" stroke="#a68157" stroke-width="1.5"/>
+                        <path d="M 18 78 L 22 90 M 28 78 L 32 90 M 38 78 L 42 90 M 48 78 L 52 90 M 58 78 L 62 90 M 68 78 L 72 90 M 78 78 L 82 90" stroke="#a68157" stroke-width="1.5"/>
+                        <path d="M 22 78 L 18 90 M 32 78 L 28 90 M 42 78 L 38 90 M 52 78 L 48 90 M 62 78 L 58 90 M 72 78 L 68 90 M 82 78 L 78 90" stroke="#a68157" stroke-width="1.5"/>
+                    </g>
+                    <!-- Arabic Text -->
+                    <text x="390" y="42" font-family="'Tajawal', sans-serif" font-weight="900" font-size="24" fill="#6e563b" text-anchor="end">مركز الحسن بن عبدالله الكاف</text>
+                    <text x="390" y="68" font-family="'Tajawal', sans-serif" font-weight="700" font-size="19" fill="#6e563b" text-anchor="end">للثقافة والتنمية</text>
+                    <!-- English Text -->
+                    <text x="390" y="90" font-family="'Outfit', sans-serif" font-weight="700" font-size="16.5" fill="#a68157" text-anchor="end">Alhassan Bin Abdllah Alkaff Center</text>
+                    <text x="390" y="108" font-family="'Outfit', sans-serif" font-weight="500" font-size="14.5" fill="#a68157" text-anchor="end">Culture & Development</text>
+                </svg>
+            </a>
+            
+            <button class="mobile-menu-btn" aria-label="Toggle Menu">☰</button>
+            
+            <nav class="nav-menu">
+                <a href="#home" class="nav-link active" data-i18n="navHome">الرئيسية</a>
+                <a href="#about" class="nav-link" data-i18n="navAbout">من نحن</a>
+                <a href="#goals" class="nav-link" data-i18n="navGoals">أهدافنا</a>
+                <a href="#scopes" class="nav-link" data-i18n="navScopes">نطاقات العمل</a>
+                <a href="#contact" class="nav-link" data-i18n="navContact">اتصل بنا</a>
+            </nav>
+
+            <div class="nav-actions">
+                <button class="lang-switch-btn" id="lang-switch">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
+                    <span id="lang-switch-text">EN</span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero-section">
+        <div class="hero-container">
+            <div class="hero-content">
+                <span class="hero-subtitle" data-i18n="heroSubtitle">تمكين التراث، تعزيز الابتكار</span>
+                <h1 class="hero-title" data-i18n="heroTitle">مركز الحسن بن عبدالله الكاف<br><span style="color: var(--primary-gold);">للثقافة والتنمية</span></h1>
+                <p class="hero-desc" data-i18n="heroDesc">نسعى لتمكين المجتمعات المحلية ورعاية الإبداع الأدبي والثقافي، وحفظ التراث اليمني العريق كركيزة أساسية للتنمية المستدامة والتقدم المعرفي.</p>
+                <div class="hero-buttons">
+                    <a href="#scopes" class="btn btn-primary" data-i18n="heroBtnDiscover">اكتشف تأثيرنا</a>
+                    <a href="#contact" class="btn btn-secondary" data-i18n="heroBtnContact">تواصل معنا</a>
+                </div>
+            </div>
+            <div class="hero-image-wrapper">
+                <div class="hero-img-slider">
+                    <!-- High quality cultural photos slide in -->
+                    <div class="hero-slide active" style="background-image: url('https://images.unsplash.com/photo-1540959733332-eab4deceeaf7?auto=format&fit=crop&q=80&w=800');"></div>
+                    <div class="hero-slide" style="background-image: url('https://images.unsplash.com/photo-1578849278619-e73505e9610f?auto=format&fit=crop&q=80&w=800');"></div>
+                    <div class="hero-slide" style="background-image: url('https://images.unsplash.com/photo-1512909006721-3d6018887383?auto=format&fit=crop&q=80&w=800');"></div>
+                </div>
+                <div class="hero-image-overlay"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Literature / About Us Section -->
+    <section id="about" class="about-section">
+        <div class="section-header">
+            <span class="section-subtitle" data-i18n="aboutSubtitle">عن المركز</span>
+            <h2 class="section-title" data-i18n="aboutTitle">حكاية شغف بالثقافة والتنمية</h2>
+        </div>
+        
+        <div class="about-grid">
+            <div class="about-image-side">
+                <div class="about-image-box">
+                    <!-- Representing Tarim cultural architecture / study forum -->
+                    <img src="https://images.unsplash.com/photo-1464979681340-1261d42908a3?auto=format&fit=crop&q=80&w=800" alt="Alkaff Center Culture">
+                </div>
+                <div class="about-image-badge">
+                    <span class="about-badge-num" data-i18n="aboutBadgeNum">+١٥ سنة</span>
+                    <span class="about-badge-text" data-i18n="aboutBadgeText">من العطاء والعمل الثقافي والاجتماعي الدؤوب</span>
+                </div>
+            </div>
+            
+            <div class="about-content-side">
+                <p class="about-text" data-i18n="aboutText1">تأسس مركز الحسن بن عبدالله الكاف للثقافة والتنمية ليكون منارة للإبداع المعرفي والاجتماعي. نحن نؤمن بأن الثقافة ليست مجرد تراث يُروى، بل هي محرك أساسي للتطور والتمكين ونهضة العقول وتنمية المجتمعات.</p>
+                <p class="about-text" data-i18n="aboutText2">نعمل بجدية وتكامل لبناء جسور تواصل فاعلة، تجمع بين عراقة الماضي وآفاق المستقبل، من خلال برامج متكاملة تستهدف تطوير المواهب ورعاية التراث ونشر المعرفة الفكرية والأدبية.</p>
+                
+                <!-- Vision, Mission, Values -->
+                <div class="vvm-container">
+                    <div class="vvm-card">
+                        <span class="vvm-icon">👁️</span>
+                        <h4 data-i18n="visionTitle">رؤيتنا</h4>
+                        <p data-i18n="visionDesc">ريادة ثقافية وتنمية مجتمعية مستدامة ترتقي بالفرد والمجتمع وتحفظ الهوية والتراث.</p>
+                    </div>
+                    <div class="vvm-card">
+                        <span class="vvm-icon">🎯</span>
+                        <h4 data-i18n="missionTitle">رسالتنا</h4>
+                        <p data-i18n="missionDesc">رعاية الإبداع وبناء القدرات الوطنية ونشر الثقافة الأصيلة والابتكار من خلال مشاريع تنموية هادفة.</p>
+                    </div>
+                    <div class="vvm-card">
+                        <span class="vvm-icon">⭐</span>
+                        <h4 data-i18n="valuesTitle">قيمنا</h4>
+                        <p data-i18n="valuesDesc">الأصالة، النزاهة، العطاء المستمر، الابتكار، والعمل الجماعي المشترك.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Statistics Section (أرقام وإحصائيات المركز) -->
+    <section class="stats-section">
+        <div class="stats-grid">
+            <!-- Stat 1 -->
+            <div class="stat-card">
+                <span class="stat-number" data-i18n="statBeneficiariesVal">١٥,٠٠٠+</span>
+                <span class="stat-label" data-i18n="statBeneficiariesLabel">مستفيد مباشر</span>
+            </div>
+            <!-- Stat 2 -->
+            <div class="stat-card">
+                <span class="stat-number" data-i18n="statProjectsVal">٥٠+</span>
+                <span class="stat-label" data-i18n="statProjectsLabel">مشروع ومنشأة</span>
+            </div>
+            <!-- Stat 3 -->
+            <div class="stat-card">
+                <span class="stat-number" data-i18n="statEventsVal">١٢٠+</span>
+                <span class="stat-label" data-i18n="statEventsLabel">فعالية ثقافية وأدبية</span>
+            </div>
+            <!-- Stat 4 -->
+            <div class="stat-card">
+                <span class="stat-number" data-i18n="statManuscriptsVal">٥٠٠+</span>
+                <span class="stat-label" data-i18n="statManuscriptsLabel">مخطوطة ووثيقة محفوظة</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Strategic Goals Section -->
+    <section id="goals" class="goals-section">
+        <div class="section-header">
+            <span class="section-subtitle" data-i18n="goalsSubtitle">التوجه الاستراتيجي</span>
+            <h2 class="section-title" data-i18n="goalsTitle">أهدافنا الاستراتيجية</h2>
+        </div>
+        
+        <div class="goals-grid">
+            <!-- Goal 1 -->
+            <div class="goal-card">
+                <div class="goal-icon-container">
+                    <svg viewBox="0 0 24 24"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>
+                </div>
+                <h3 data-i18n="goal1Title">حفظ الهوية والتراث</h3>
+                <p data-i18n="goal1Desc">جمع وحماية وتوثيق التراث الثقافي والمخطوطات التاريخية ونشر الوعي بأهميتها.</p>
+            </div>
+            
+            <!-- Goal 2 -->
+            <div class="goal-card">
+                <div class="goal-icon-container">
+                    <svg viewBox="0 0 24 24"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+                </div>
+                <h3 data-i18n="goal2Title">تمكين وبناء القدرات</h3>
+                <p data-i18n="goal2Desc">تصميم وتنفيذ برامج تدريبية متخصصة لتنمية مهارات الشباب في المجالات الإدارية والثقافية.</p>
+            </div>
+            
+            <!-- Goal 3 -->
+            <div class="goal-card">
+                <div class="goal-icon-container">
+                    <svg viewBox="0 0 24 24"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20M4 19.5A2.5 2.5 0 0 0 6.5 22H20M4 19.5V3.5A2.5 2.5 0 0 1 6.5 1H20v20H6.5a2.5 2.5 0 0 1-2.5-2.5z"/></svg>
+                </div>
+                <h3 data-i18n="goal3Title">دعم الحركة الأدبية</h3>
+                <p data-i18n="goal3Desc">رعاية المبدعين والمؤلفين وإصدار الكتب والبحوث وتنشيط المنتديات الفكرية.</p>
+            </div>
+            
+            <!-- Goal 4 -->
+            <div class="goal-card">
+                <div class="goal-icon-container">
+                    <svg viewBox="0 0 24 24"><path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/></svg>
+                </div>
+                <h3 data-i18n="goal4Title">الشراكة المجتمعية</h3>
+                <p data-i18n="goal4Desc">بناء شبكة علاقات محلية ودولية لدعم مبادرات التنمية المستدامة والعمل الإنساني.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Scopes of Work & Projects (Combined Dynamic Section) -->
+    <section id="scopes" class="scopes-section">
+        <div class="section-header">
+            <span class="section-subtitle" data-i18n="scopesSubtitle">مجالات التركيز</span>
+            <h2 class="section-title" data-i18n="scopesTitle">نطاقات عمل المركز</h2>
+        </div>
+        
+        <div class="scopes-container">
+            <!-- Scopes Filters Tabs -->
+            <div class="scopes-tabs-nav">
+                <button class="scope-tab active" data-scope="all">
+                    <svg viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+                    <span data-i18n="scopeAll">الكل</span>
+                </button>
+                <button class="scope-tab" data-scope="culture">
+                    <svg viewBox="0 0 24 24"><path d="M12 21a9.004 9.004 0 0 0 8.716-6.747M12 21a9.004 9.004 0 0 1-8.716-6.747M12 21V3m0 18H3.3M12 3a9.004 9.004 0 0 1 8.716 6.747M12 3a9.004 9.004 0 0 0-8.716 6.747" stroke="currentColor" stroke-width="2"/></svg>
+                    <span data-i18n="scopeCulture">الثقافة والأدب</span>
+                </button>
+                <button class="scope-tab" data-scope="development">
+                    <svg viewBox="0 0 24 24"><path d="M17 20h5v-2a3 3 0 0 0-5.356-1.857M17 20H7m10 0v-3c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 0 1 5.356-1.857M7 20v-3c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 0 1 9.288 0M15 7a3 3 0 1 1-6 0 3 3 0 0 1 6 0zm6 3a2 2 0 1 1-4 0 2 2 0 0 1 4 0zM7 10a2 2 0 1 1-4 0 2 2 0 0 1 4 0z" stroke="currentColor" stroke-width="2"/></svg>
+                    <span data-i18n="scopeDevelopment">التنمية والتدريب</span>
+                </button>
+                <button class="scope-tab" data-scope="heritage">
+                    <svg viewBox="0 0 24 24"><path d="M12 22c5.523 0 10-4.477 10-10S17.523 2 12 2 2 6.477 2 12s4.477 10 10 10zM12 6v6l4 2" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                    <span data-i18n="scopeHeritage">التراث والتوثيق</span>
+                </button>
+            </div>
+            
+            <!-- Projects Grid (Rendered dynamically via script.js) -->
+            <div class="projects-grid-container">
+                <div class="projects-grid" id="projects-grid">
+                    <!-- Cards will be populated here -->
+                </div>
+            </div>
+            <!-- View All Projects Button (شاشة عرض كافة المشاريع) -->
+            <div style="text-align: center; margin-top: 4rem;">
+                <a href="projects.html" class="btn btn-secondary" style="border-radius: 30px; padding: 0.9rem 2.5rem;" data-i18n="btnAllProjects">عرض كافة المشاريع</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Us Section -->
+    <section id="contact" class="contact-section">
+        <div class="section-header">
+            <span class="section-subtitle" data-i18n="contactSubtitle">تواصل معنا</span>
+            <h2 class="section-title" data-i18n="contactTitle">يسعدنا دائماً سماع صوتك</h2>
+        </div>
+        
+        <div class="contact-grid">
+            <!-- Info Column -->
+            <div class="contact-info-side">
+                <h3 data-i18n="contactInfoTitle">بيانات الاتصال</h3>
+                <div class="contact-info-list">
+                    <!-- Phone -->
+                    <div class="contact-info-item">
+                        <div class="contact-icon-box">
+                            <svg viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                        </div>
+                        <div class="contact-details">
+                            <h4 data-i18n="contactPhone">الهاتف</h4>
+                            <p dir="ltr">+967 5 415330</p>
+                        </div>
+                    </div>
+                    
+                    <!-- Email -->
+                    <div class="contact-info-item">
+                        <div class="contact-icon-box">
+                            <svg viewBox="0 0 24 24"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+                        </div>
+                        <div class="contact-details">
+                            <h4 data-i18n="contactEmail">البريد الإلكتروني</h4>
+                            <p>info@alkaffcenter.com</p>
+                        </div>
+                    </div>
+                    
+                    <!-- Address -->
+                    <div class="contact-info-item">
+                        <div class="contact-icon-box">
+                            <svg viewBox="0 0 24 24"><path d="M12 2a8 8 0 0 0-8 8c0 5.25 8 12 8 12s8-6.75 8-12a8 8 0 0 0-8-8z"/><circle cx="12" cy="10" r="3"/></svg>
+                        </div>
+                        <div class="contact-details">
+                            <h4 data-i18n="contactAddress">العنوان والمدينة</h4>
+                            <p data-i18n="contactAddressVal">تريم، حضرموت، الجمهورية اليمنية</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Social media links -->
+                <div class="social-links">
+                    <a href="https://facebook.com/alkaffcenter" target="_blank" class="social-btn" aria-label="Facebook">
+                        <svg viewBox="0 0 24 24"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
+                    </a>
+                    <a href="https://twitter.com/alkaffcenter" target="_blank" class="social-btn" aria-label="Twitter/X">
+                        <svg viewBox="0 0 24 24"><path d="M23 3a10.9 10.9 0 0 1-3.14 1.53 4.48 4.48 0 0 0-7.86 3v1A10.66 10.66 0 0 1 3 4s-4 9 5 13a11.64 11.64 0 0 1-7 2c9 5 20 0 20-11.5a4.5 4.5 0 0 0-.08-.83A7.72 7.72 0 0 0 23 3z"/></svg>
+                    </a>
+                    <a href="https://instagram.com/alkaffcenter" target="_blank" class="social-btn" aria-label="Instagram">
+                        <svg viewBox="0 0 24 24"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+                    </a>
+                    <a href="https://youtube.com/c/alkaffcenter" target="_blank" class="social-btn" aria-label="YouTube">
+                        <svg viewBox="0 0 24 24"><path d="M22.54 6.42a2.78 2.78 0 0 0-1.94-2C18.88 4 12 4 12 4s-6.88 0-8.6.46a2.78 2.78 0 0 0-1.94 2A29 29 0 0 0 1 11.75a29 29 0 0 0 .46 5.33A2.78 2.78 0 0 0 3.4 19c1.72.46 8.6.46 8.6.46s6.88 0 8.6-.46a2.78 2.78 0 0 0 1.94-2 29 29 0 0 0 .46-5.25 29 29 0 0 0-.46-5.33z"/><polygon points="9.75,15.02 15.5,11.75 9.75,8.48"/></svg>
+                    </a>
+                </div>
+            </div>
+            
+            <!-- Contact Form Box -->
+            <div class="contact-form-box">
+                <form id="contactForm">
+                    <h3 style="margin-bottom: 2rem; color: var(--primary-green-dark);" data-i18n="contactFormTitle">أرسل لنا رسالة مباشرة</h3>
+                    
+                    <div class="form-group">
+                        <label for="formNameInput" data-i18n="formName">الاسم الكامل</label>
+                        <input type="text" id="formNameInput" class="form-control" data-i18n="formName" required placeholder="الاسم الكامل">
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="formEmailInput" data-i18n="formEmail">البريد الإلكتروني</label>
+                        <input type="email" id="formEmailInput" class="form-control" data-i18n="formEmail" required placeholder="البريد الإلكتروني">
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="formSubjectInput" data-i18n="formSubject">موضوع الرسالة</label>
+                        <input type="text" id="formSubjectInput" class="form-control" data-i18n="formSubject" required placeholder="موضوع الرسالة">
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="formMessageInput" data-i18n="formMessage">تفاصيل رسالتك...</label>
+                        <textarea id="formMessageInput" class="form-control" data-i18n="formMessage" required placeholder="تفاصيل رسالتك..."></textarea>
+                    </div>
+                    
+                    <button type="submit" class="form-submit-btn">
+                        <span data-i18n="formSubmit">إرسال الرسالة</span>
+                        <svg viewBox="0 0 24 24" width="20" height="20"><path d="M22 2L11 13M22 2l-7 20-4-9-9-4 20-7z" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                    </button>
+                </form>
+
+                <!-- Success Overlay -->
+                <div class="form-success-overlay" id="successOverlay">
+                    <div class="success-message-box">
+                        <div class="success-icon">
+                            <svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12" stroke="currentColor" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                        </div>
+                        <h4 data-i18n="successTitle">تم الإرسال بنجاح!</h4>
+                        <p data-i18n="successDesc">شكراً لتواصلك معنا. سنقوم بمراجعة رسالتك والرد عليك في أقرب وقت ممكن عبر بريدك الإلكتروني.</p>
+                        <button type="button" class="btn btn-primary" id="successCloseBtn" data-i18n="successBtn">موافق</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-container">
+            <div class="footer-col-about">
+                <!-- Inline SVG Logo for Footer (white/gold themed) -->
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 120" style="height: 65px; width: auto;">
+                    <!-- Left arch element -->
+                    <path d="M 0 40 C 0 10, 40 10, 40 40 L 40 120" fill="none" stroke="#faf9f6" stroke-width="5" />
+                    <path d="M 10 50 C 10 25, 30 25, 30 50 L 30 120" fill="none" stroke="#faf9f6" stroke-width="3" />
+                    
+                    <!-- Center Logo Arch & Palm Leaf -->
+                    <g transform="translate(410, 10)">
+                        <rect x="0" y="0" width="100" height="100" rx="6" fill="none" stroke="#faf9f6" stroke-width="3" />
+                        <path d="M 15 90 L 15 50 C 15 22, 85 22, 85 50 L 85 90 Z" fill="none" stroke="#faf9f6" stroke-width="3" />
+                        <rect x="75" y="10" width="8" height="8" fill="none" stroke="#faf9f6" stroke-width="1.5" transform="rotate(45 79 14)"/>
+                        <circle cx="85" cy="22" r="2" fill="#faf9f6"/>
+                        <path d="M 22 80 Q 42 42 75 18" fill="none" stroke="#a68157" stroke-width="3.5" stroke-linecap="round"/>
+                        <path d="M 33 67 C 24 58, 20 60, 15 63" fill="none" stroke="#a68157" stroke-width="2.5" stroke-linecap="round"/>
+                        <path d="M 40 55 C 30 46, 26 48, 20 52" fill="none" stroke="#a68157" stroke-width="2.5" stroke-linecap="round"/>
+                        <path d="M 48 45 C 38 36, 33 38, 27 42" fill="none" stroke="#a68157" stroke-width="2.5" stroke-linecap="round"/>
+                        <path d="M 57 34 C 47 25, 42 27, 36 31" fill="none" stroke="#a68157" stroke-width="2.5" stroke-linecap="round"/>
+                        <path d="M 68 24 C 58 15, 53 17, 47 21" fill="none" stroke="#a68157" stroke-width="2.5" stroke-linecap="round"/>
+                        <line x1="15" y1="78" x2="85" y2="78" stroke="#faf9f6" stroke-width="1.5"/>
+                        <path d="M 18 78 L 22 90 M 28 78 L 32 90 M 38 78 L 42 90 M 48 78 L 52 90 M 58 78 L 62 90 M 68 78 L 72 90 M 78 78 L 82 90" stroke="#faf9f6" stroke-width="1.5"/>
+                        <path d="M 22 78 L 18 90 M 32 78 L 28 90 M 42 78 L 38 90 M 52 78 L 48 90 M 62 78 L 58 90 M 72 78 L 68 90 M 82 78 L 78 90" stroke="#faf9f6" stroke-width="1.5"/>
+                    </g>
+                    <!-- Arabic Text -->
+                    <text x="390" y="42" font-family="'Tajawal', sans-serif" font-weight="900" font-size="24" fill="#faf9f6" text-anchor="end">مركز الحسن بن عبدالله الكاف</text>
+                    <text x="390" y="68" font-family="'Tajawal', sans-serif" font-weight="700" font-size="19" fill="#faf9f6" text-anchor="end">للثقافة والتنمية</text>
+                    <!-- English Text -->
+                    <text x="390" y="90" font-family="'Outfit', sans-serif" font-weight="700" font-size="16.5" fill="#a68157" text-anchor="end">Alhassan Bin Abdllah Alkaff Center</text>
+                    <text x="390" y="108" font-family="'Outfit', sans-serif" font-weight="500" font-size="14.5" fill="#a68157" text-anchor="end">Culture & Development</text>
+                </svg>
+                <p class="footer-about-text" data-i18n="footerAbout">مركز رائد يعنى بحفظ الهوية الثقافية اليمنية وتقديم مشاريع تنموية مستدامة تعزز التماسك الاجتماعي وبناء قدرات الشباب.</p>
+            </div>
+            
+            <div class="footer-col-links">
+                <h3 data-i18n="footerLinks">روابط سريعة</h3>
+                <ul class="footer-links-list">
+                    <li><a href="#home" data-i18n="navHome">الرئيسية</a></li>
+                    <li><a href="#about" data-i18n="navAbout">من نحن</a></li>
+                    <li><a href="#goals" data-i18n="navGoals">أهدافنا</a></li>
+                    <li><a href="#scopes" data-i18n="navScopes">نطاقات العمل</a></li>
+                    <li><a href="#contact" data-i18n="navContact">اتصل بنا</a></li>
+                </ul>
+            </div>
+            
+            <div class="footer-col-contact">
+                <h3 data-i18n="contactInfoTitle">بيانات الاتصال</h3>
+                <div class="footer-contact-list">
+                    <div class="footer-contact-item">
+                        <svg viewBox="0 0 24 24"><path d="M12 2a8 8 0 0 0-8 8c0 5.25 8 12 8 12s8-6.75 8-12a8 8 0 0 0-8-8z"/><circle cx="12" cy="10" r="3"/></svg>
+                        <span data-i18n="contactAddressVal">تريم، حضرموت، الجمهورية اليمنية</span>
+                    </div>
+                    <div class="footer-contact-item">
+                        <svg viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                        <span dir="ltr">+967 5 415330</span>
+                    </div>
+                    <div class="footer-contact-item">
+                        <svg viewBox="0 0 24 24"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+                        <span>info@alkaffcenter.com</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <div class="footer-bottom">
+            <p data-i18n="footerRights">جميع الحقوق محفوظة. © ٢٠٢٦ مركز الحسن بن عبدالله الكاف للثقافة والتنمية</p>
+            <p>Designed with ❤️ for Culture & Development</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
